@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#7c0d0e">
+  <title>Anushri &amp; Niranjan · 14 February</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Montserrat:wght@400;500;700&family=Pinyon+Script&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro-open">
+
+  <div id="splash">
+    <div class="gif gif-cover" data-gif="cover"></div>
+  </div>
+
+  <div id="intro" role="dialog" aria-label="Your invitation">
+    <div class="pull" id="pull">
+      <div class="insert" id="insert">
+        <div class="face front">
+          <div class="strip" id="strip"></div>
+          <span class="tab">pull me &darr;</span>
+        </div>
+        <div class="face reverse">
+          <div class="gif gif-reveal" data-gif="reveal"></div>
+          <p class="who">Anushri <i>and</i> Niranjan</p>
+          <p class="what">are throwing a wedding partyy</p>
+          <p class="invited">and you're invited</p>
+        </div>
+      </div>
+      <button type="button" class="sleeve" id="sleeve" aria-label="Pull the photos out">
+        <span class="sleeve-title">We got you<br>Valentine's<br>Day plans</span>
+      </button>
+    </div>
+    <button type="button" class="button light" id="enter" hidden>Take me there</button>
+    <button type="button" class="skip" id="skip">skip</button>
+  </div>
+
+  <main>
+    <header class="hero">
+      <h1>Save the Date</h1>
+      <figure class="portrait">
+        <img src="photos/wall.jpg" alt="Anushri and Niranjan sitting on a brick wall, laughing">
+        <div class="gif gif-home" data-gif="home"></div>
+      </figure>
+      <a href="#rsvp" class="button light">RSVP</a>
+    </header>
+
+    <section class="stripes" aria-label="Date and location">
+      <div class="details">
+        <p class="big" data-text="dateText"></p>
+        <p data-text="venue"></p>
+        <a data-map class="map" target="_blank" rel="noopener">Open location &#8599;</a>
+      </div>
+    </section>
+
+    <section id="rsvp">
+      <div class="frame">
+        <p class="eyebrow">take a look &amp; tell us</p>
+        <h2>Your RSVP</h2>
+
+        <form id="rsvp-form">
+          <fieldset class="step">
+            <legend>Your name</legend>
+            <div class="row">
+              <input name="firstName" required maxlength="60" autocomplete="given-name" placeholder="First name" aria-label="First name">
+              <input name="lastName" required maxlength="60" autocomplete="family-name" placeholder="Last name" aria-label="Last name">
+            </div>
+            <input type="tel" name="phone" required maxlength="20" autocomplete="tel" inputmode="tel" id="phone" placeholder="Mobile, e.g. 98765 43210" aria-label="Mobile number" class="phone">
+            <p class="hint-line">We use your number so you can come back and edit this.</p>
+            <p class="welcome" id="welcome" hidden>Welcome back! Your earlier answers are filled in. <button type="button" class="link" id="not-me">Not you?</button></p>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend>You're coming as</legend>
+            <select name="guestType" id="guest-type" required aria-label="You're coming as">
+              <option value="">Choose one</option>
+              <option value="bachelor">Bachelor</option>
+              <option value="family">Family</option>
+            </select>
+            <label id="count-field" hidden>How many of you are coming?
+              <select name="count" id="count">
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend>Will you be there?</legend>
+            <div class="gif gif-attend" data-gif="attend"></div>
+            <div class="options two">
+              <label><input type="radio" name="attending" value="yes" required><span>Yes, of course</span></label>
+              <label><input type="radio" name="attending" value="no"><span>Can't, but I owe you a treat</span></label>
+            </div>
+          </fieldset>
+
+          <details class="agenda">
+            <summary>Our agenda for the 14th</summary>
+            <ol id="agenda"></ol>
+          </details>
+
+          <div id="attending-fields" hidden>
+            <fieldset class="step">
+              <legend>Would you be requiring stay?</legend>
+              <div class="options two">
+                <label><input type="radio" name="stay" value="yes"><span>Yes</span></label>
+                <label><input type="radio" name="stay" value="no"><span>No</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend>Your travel</legend>
+              <div class="options two">
+                <label><input type="radio" name="travelPlan" value="planned"><span>Planned</span></label>
+                <label><input type="radio" name="travelPlan" value="later"><span>Yet to plan</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="step" id="travel-step" hidden>
+              <legend>How will you get here?</legend>
+              <div class="options three">
+                <label><input type="radio" name="travel" value="road"><span>By car</span></label>
+                <label><input type="radio" name="travel" value="flight"><span>Flight</span></label>
+                <label><input type="radio" name="travel" value="train"><span>Train</span></label>
+              </div>
+              <div id="arrival-fields" hidden>
+                <p id="arrival-question"></p>
+                <div class="row">
+                  <input type="date" id="arrival-date" name="arrivalDate" min="2027-02-01" max="2027-02-14" aria-label="Date">
+                  <input type="time" id="arrival-time" name="arrivalTime" aria-label="Time">
+                </div>
+              </div>
+            </fieldset>
+          </div>
+
+          <fieldset class="step">
+            <legend>Drop us a note <em>(optional)</em></legend>
+            <textarea name="note" rows="3" maxlength="1000" aria-label="Drop us a note"></textarea>
+          </fieldset>
+
+          <input class="trap" name="hp_check" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <button class="button light">Send my RSVP</button>
+          <p id="status" role="status"></p>
+        </form>
+
+        <div id="printer" hidden>
+          <p class="eyebrow" id="thanks" tabindex="-1"></p>
+          <div class="slot"></div>
+          <div class="feed">
+            <article class="ticket">
+              <div class="ticket-ink">
+                <p class="admits" id="t-admits"></p>
+                <p class="t-name" id="t-name"></p>
+                <div class="heart-row">
+                  <span>Anushri</span>
+                  <span class="heart"><img src="photos/heart.jpg" alt=""></span>
+                  <span>Niranjan</span>
+                </div>
+                <p class="request" id="t-kind"></p>
+                <p class="t-title" id="t-title"></p>
+                <dl id="t-when">
+                  <div class="wide"><dt>Date</dt><dd data-text="dateText"></dd></div>
+                  <div class="wide"><dt>Location</dt><dd data-text="venue"></dd></div>
+                </dl>
+                <p class="t-foot"><span>No. <b>12112023</b></span></p>
+              </div>
+            </article>
+          </div>
+          <div class="gif gif-ticket" data-gif="ticket"></div>
+          <button type="button" class="link" id="again">Edit my reply</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="us" class="wedding-only">
+      <h2>About us</h2>
+      <div id="tidbits" class="prints"></div>
+    </section>
+
+    <figure class="prep">
+      <figcaption>so... how's the wedding prep going?</figcaption>
+      <div class="gif gif-prep" data-gif="prep"></div>
+    </figure>
+  </main>
+
+  <footer>See you on the fourteenth.</footer>
+
+  <audio id="music" preload="auto"></audio>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
