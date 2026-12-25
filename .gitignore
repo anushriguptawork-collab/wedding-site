@@ -1,0 +1,4 @@
+# guest replies stay off GitHub
+data/
+.DS_Store
+__pycache__/
