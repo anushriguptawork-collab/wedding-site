@@ -2,7 +2,7 @@
 window.SITE_CONFIG = {
   // "/api" uses the local test server. When you deploy, paste the
   // Google Apps Script web app URL here (see README.md).
-  apiUrl: "/api",
+  apiUrl: "https://script.google.com/macros/s/AKfycbxO4rgyy85It-9hIbeQzKBHnWWhmN9wf6oREoT3tQNGSj0e1c3OiXf7kuadD7R6zr28/exec",
 
   // "wedding" adds the "About us" section. On localhost, preview with ?preview=wedding
   phase: "rsvp",
